@@ -1,0 +1,729 @@
+{
+ "saison": "2026/27",
+ "start": "2026-12-14",
+ "spieltage": [
+  {
+   "spieltag": 1,
+   "spielfrei": "Linz",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Leipzig",
+     "gast": "Salzburg",
+     "datum": "2026-12-14"
+    },
+    {
+     "spiel": 2,
+     "heim": "Basel",
+     "gast": "Freiburg",
+     "datum": "2026-12-15"
+    },
+    {
+     "spiel": 3,
+     "heim": "Köln",
+     "gast": "Zürich",
+     "datum": "2026-12-16"
+    },
+    {
+     "spiel": 4,
+     "heim": "München",
+     "gast": "Luzern",
+     "datum": "2026-12-17"
+    },
+    {
+     "spiel": 5,
+     "heim": "Innsbruck",
+     "gast": "Bern",
+     "datum": "2026-12-18"
+    },
+    {
+     "spiel": 6,
+     "heim": "Graz",
+     "gast": "St. Gallen",
+     "datum": "2026-12-19"
+    },
+    {
+     "spiel": 7,
+     "heim": "Wien",
+     "gast": "Hamburg",
+     "datum": "2026-12-20"
+    }
+   ],
+   "thema": "Winter",
+   "matrix": "daten/matrix_winter_2024_25.json"
+  },
+  {
+   "spieltag": 2,
+   "spielfrei": "Bern",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "St. Gallen",
+     "gast": "Freiburg",
+     "datum": "2026-12-21"
+    },
+    {
+     "spiel": 2,
+     "heim": "Salzburg",
+     "gast": "Köln",
+     "datum": "2026-12-22"
+    },
+    {
+     "spiel": 3,
+     "heim": "Luzern",
+     "gast": "Leipzig",
+     "datum": "2026-12-23"
+    },
+    {
+     "spiel": 4,
+     "heim": "Zürich",
+     "gast": "Basel",
+     "datum": "2026-12-24"
+    },
+    {
+     "spiel": 5,
+     "heim": "Linz",
+     "gast": "Graz",
+     "datum": "2026-12-25"
+    },
+    {
+     "spiel": 6,
+     "heim": "Hamburg",
+     "gast": "München",
+     "datum": "2026-12-26"
+    },
+    {
+     "spiel": 7,
+     "heim": "Wien",
+     "gast": "Innsbruck",
+     "datum": "2026-12-27"
+    }
+   ]
+  },
+  {
+   "spieltag": 3,
+   "spielfrei": "Wien",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Zürich",
+     "gast": "Salzburg",
+     "datum": "2026-12-28"
+    },
+    {
+     "spiel": 2,
+     "heim": "Freiburg",
+     "gast": "Linz",
+     "datum": "2026-12-29"
+    },
+    {
+     "spiel": 3,
+     "heim": "Köln",
+     "gast": "Luzern",
+     "datum": "2026-12-30"
+    },
+    {
+     "spiel": 4,
+     "heim": "Graz",
+     "gast": "Bern",
+     "datum": "2026-12-31"
+    },
+    {
+     "spiel": 5,
+     "heim": "München",
+     "gast": "Innsbruck",
+     "datum": "2027-01-01"
+    },
+    {
+     "spiel": 6,
+     "heim": "Basel",
+     "gast": "St. Gallen",
+     "datum": "2027-01-02"
+    },
+    {
+     "spiel": 7,
+     "heim": "Leipzig",
+     "gast": "Hamburg",
+     "datum": "2027-01-03"
+    }
+   ]
+  },
+  {
+   "spieltag": 4,
+   "spielfrei": "München",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Salzburg",
+     "gast": "Basel",
+     "datum": "2027-01-04"
+    },
+    {
+     "spiel": 2,
+     "heim": "Linz",
+     "gast": "St. Gallen",
+     "datum": "2027-01-05"
+    },
+    {
+     "spiel": 3,
+     "heim": "Bern",
+     "gast": "Freiburg",
+     "datum": "2027-01-06"
+    },
+    {
+     "spiel": 4,
+     "heim": "Innsbruck",
+     "gast": "Leipzig",
+     "datum": "2027-01-07"
+    },
+    {
+     "spiel": 5,
+     "heim": "Luzern",
+     "gast": "Zürich",
+     "datum": "2027-01-08"
+    },
+    {
+     "spiel": 6,
+     "heim": "Hamburg",
+     "gast": "Köln",
+     "datum": "2027-01-09"
+    },
+    {
+     "spiel": 7,
+     "heim": "Wien",
+     "gast": "Graz",
+     "datum": "2027-01-10"
+    }
+   ]
+  },
+  {
+   "spieltag": 5,
+   "spielfrei": "Leipzig",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Basel",
+     "gast": "Linz",
+     "datum": "2027-01-11"
+    },
+    {
+     "spiel": 2,
+     "heim": "Salzburg",
+     "gast": "Luzern",
+     "datum": "2027-01-12"
+    },
+    {
+     "spiel": 3,
+     "heim": "Zürich",
+     "gast": "Hamburg",
+     "datum": "2027-01-13"
+    },
+    {
+     "spiel": 4,
+     "heim": "Freiburg",
+     "gast": "Wien",
+     "datum": "2027-01-14"
+    },
+    {
+     "spiel": 5,
+     "heim": "Köln",
+     "gast": "Innsbruck",
+     "datum": "2027-01-15"
+    },
+    {
+     "spiel": 6,
+     "heim": "Graz",
+     "gast": "München",
+     "datum": "2027-01-16"
+    },
+    {
+     "spiel": 7,
+     "heim": "St. Gallen",
+     "gast": "Bern",
+     "datum": "2027-01-17"
+    }
+   ]
+  },
+  {
+   "spieltag": 6,
+   "spielfrei": "Köln",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Bern",
+     "gast": "Linz",
+     "datum": "2027-01-18"
+    },
+    {
+     "spiel": 2,
+     "heim": "Hamburg",
+     "gast": "Salzburg",
+     "datum": "2027-01-19"
+    },
+    {
+     "spiel": 3,
+     "heim": "Wien",
+     "gast": "St. Gallen",
+     "datum": "2027-01-20"
+    },
+    {
+     "spiel": 4,
+     "heim": "Innsbruck",
+     "gast": "Zürich",
+     "datum": "2027-01-21"
+    },
+    {
+     "spiel": 5,
+     "heim": "Leipzig",
+     "gast": "Graz",
+     "datum": "2027-01-22"
+    },
+    {
+     "spiel": 6,
+     "heim": "Luzern",
+     "gast": "Basel",
+     "datum": "2027-01-23"
+    },
+    {
+     "spiel": 7,
+     "heim": "München",
+     "gast": "Freiburg",
+     "datum": "2027-01-24"
+    }
+   ]
+  },
+  {
+   "spieltag": 7,
+   "spielfrei": "Zürich",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Luzern",
+     "gast": "Hamburg",
+     "datum": "2027-01-25"
+    },
+    {
+     "spiel": 2,
+     "heim": "St. Gallen",
+     "gast": "München",
+     "datum": "2027-01-26"
+    },
+    {
+     "spiel": 3,
+     "heim": "Köln",
+     "gast": "Graz",
+     "datum": "2027-01-27"
+    },
+    {
+     "spiel": 4,
+     "heim": "Basel",
+     "gast": "Bern",
+     "datum": "2027-01-28"
+    },
+    {
+     "spiel": 5,
+     "heim": "Linz",
+     "gast": "Wien",
+     "datum": "2027-01-29"
+    },
+    {
+     "spiel": 6,
+     "heim": "Salzburg",
+     "gast": "Innsbruck",
+     "datum": "2027-01-30"
+    },
+    {
+     "spiel": 7,
+     "heim": "Freiburg",
+     "gast": "Leipzig",
+     "datum": "2027-01-31"
+    }
+   ]
+  },
+  {
+   "spieltag": 8,
+   "spielfrei": "Salzburg",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Hamburg",
+     "gast": "Basel",
+     "datum": "2027-02-01"
+    },
+    {
+     "spiel": 2,
+     "heim": "Wien",
+     "gast": "Bern",
+     "datum": "2027-02-02"
+    },
+    {
+     "spiel": 3,
+     "heim": "Innsbruck",
+     "gast": "Luzern",
+     "datum": "2027-02-03"
+    },
+    {
+     "spiel": 4,
+     "heim": "München",
+     "gast": "Linz",
+     "datum": "2027-02-04"
+    },
+    {
+     "spiel": 5,
+     "heim": "Leipzig",
+     "gast": "St. Gallen",
+     "datum": "2027-02-05"
+    },
+    {
+     "spiel": 6,
+     "heim": "Graz",
+     "gast": "Zürich",
+     "datum": "2027-02-06"
+    },
+    {
+     "spiel": 7,
+     "heim": "Köln",
+     "gast": "Freiburg",
+     "datum": "2027-02-07"
+    }
+   ]
+  },
+  {
+   "spieltag": 9,
+   "spielfrei": "Luzern",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Basel",
+     "gast": "Wien",
+     "datum": "2027-02-08"
+    },
+    {
+     "spiel": 2,
+     "heim": "Hamburg",
+     "gast": "Innsbruck",
+     "datum": "2027-02-09"
+    },
+    {
+     "spiel": 3,
+     "heim": "Bern",
+     "gast": "München",
+     "datum": "2027-02-10"
+    },
+    {
+     "spiel": 4,
+     "heim": "Linz",
+     "gast": "Leipzig",
+     "datum": "2027-02-11"
+    },
+    {
+     "spiel": 5,
+     "heim": "St. Gallen",
+     "gast": "Köln",
+     "datum": "2027-02-12"
+    },
+    {
+     "spiel": 6,
+     "heim": "Zürich",
+     "gast": "Freiburg",
+     "datum": "2027-02-13"
+    },
+    {
+     "spiel": 7,
+     "heim": "Salzburg",
+     "gast": "Graz",
+     "datum": "2027-02-14"
+    }
+   ]
+  },
+  {
+   "spieltag": 10,
+   "spielfrei": "Hamburg",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Innsbruck",
+     "gast": "Basel",
+     "datum": "2027-02-15"
+    },
+    {
+     "spiel": 2,
+     "heim": "München",
+     "gast": "Wien",
+     "datum": "2027-02-16"
+    },
+    {
+     "spiel": 3,
+     "heim": "Leipzig",
+     "gast": "Bern",
+     "datum": "2027-02-17"
+    },
+    {
+     "spiel": 4,
+     "heim": "Graz",
+     "gast": "Luzern",
+     "datum": "2027-02-18"
+    },
+    {
+     "spiel": 5,
+     "heim": "Köln",
+     "gast": "Linz",
+     "datum": "2027-02-19"
+    },
+    {
+     "spiel": 6,
+     "heim": "Freiburg",
+     "gast": "Salzburg",
+     "datum": "2027-02-20"
+    },
+    {
+     "spiel": 7,
+     "heim": "Zürich",
+     "gast": "St. Gallen",
+     "datum": "2027-02-21"
+    }
+   ]
+  },
+  {
+   "spieltag": 11,
+   "spielfrei": "Innsbruck",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Basel",
+     "gast": "München",
+     "datum": "2027-02-22"
+    },
+    {
+     "spiel": 2,
+     "heim": "Wien",
+     "gast": "Leipzig",
+     "datum": "2027-02-23"
+    },
+    {
+     "spiel": 3,
+     "heim": "Hamburg",
+     "gast": "Graz",
+     "datum": "2027-02-24"
+    },
+    {
+     "spiel": 4,
+     "heim": "Bern",
+     "gast": "Köln",
+     "datum": "2027-02-25"
+    },
+    {
+     "spiel": 5,
+     "heim": "Luzern",
+     "gast": "Freiburg",
+     "datum": "2027-02-26"
+    },
+    {
+     "spiel": 6,
+     "heim": "Linz",
+     "gast": "Zürich",
+     "datum": "2027-02-27"
+    },
+    {
+     "spiel": 7,
+     "heim": "Salzburg",
+     "gast": "St. Gallen",
+     "datum": "2027-02-28"
+    }
+   ]
+  },
+  {
+   "spieltag": 12,
+   "spielfrei": "Basel",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Wien",
+     "gast": "Köln",
+     "datum": "2027-03-01"
+    },
+    {
+     "spiel": 2,
+     "heim": "München",
+     "gast": "Leipzig",
+     "datum": "2027-03-02"
+    },
+    {
+     "spiel": 3,
+     "heim": "Innsbruck",
+     "gast": "Graz",
+     "datum": "2027-03-03"
+    },
+    {
+     "spiel": 4,
+     "heim": "Hamburg",
+     "gast": "Freiburg",
+     "datum": "2027-03-04"
+    },
+    {
+     "spiel": 5,
+     "heim": "Bern",
+     "gast": "Zürich",
+     "datum": "2027-03-05"
+    },
+    {
+     "spiel": 6,
+     "heim": "Luzern",
+     "gast": "St. Gallen",
+     "datum": "2027-03-06"
+    },
+    {
+     "spiel": 7,
+     "heim": "Linz",
+     "gast": "Salzburg",
+     "datum": "2027-03-07"
+    }
+   ]
+  },
+  {
+   "spieltag": 13,
+   "spielfrei": "Graz",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Leipzig",
+     "gast": "Basel",
+     "datum": "2027-03-08"
+    },
+    {
+     "spiel": 2,
+     "heim": "Freiburg",
+     "gast": "Innsbruck",
+     "datum": "2027-03-09"
+    },
+    {
+     "spiel": 3,
+     "heim": "Zürich",
+     "gast": "Wien",
+     "datum": "2027-03-10"
+    },
+    {
+     "spiel": 4,
+     "heim": "St. Gallen",
+     "gast": "Hamburg",
+     "datum": "2027-03-11"
+    },
+    {
+     "spiel": 5,
+     "heim": "Salzburg",
+     "gast": "Bern",
+     "datum": "2027-03-12"
+    },
+    {
+     "spiel": 6,
+     "heim": "Linz",
+     "gast": "Luzern",
+     "datum": "2027-03-13"
+    },
+    {
+     "spiel": 7,
+     "heim": "Köln",
+     "gast": "München",
+     "datum": "2027-03-14"
+    }
+   ]
+  },
+  {
+   "spieltag": 14,
+   "spielfrei": "Freiburg",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Basel",
+     "gast": "Graz",
+     "datum": "2027-03-15"
+    },
+    {
+     "spiel": 2,
+     "heim": "München",
+     "gast": "Zürich",
+     "datum": "2027-03-16"
+    },
+    {
+     "spiel": 3,
+     "heim": "Innsbruck",
+     "gast": "St. Gallen",
+     "datum": "2027-03-17"
+    },
+    {
+     "spiel": 4,
+     "heim": "Hamburg",
+     "gast": "Linz",
+     "datum": "2027-03-18"
+    },
+    {
+     "spiel": 5,
+     "heim": "Leipzig",
+     "gast": "Köln",
+     "datum": "2027-03-19"
+    },
+    {
+     "spiel": 6,
+     "heim": "Wien",
+     "gast": "Salzburg",
+     "datum": "2027-03-20"
+    },
+    {
+     "spiel": 7,
+     "heim": "Bern",
+     "gast": "Luzern",
+     "datum": "2027-03-21"
+    }
+   ]
+  },
+  {
+   "spieltag": 15,
+   "spielfrei": "St. Gallen",
+   "spiele": [
+    {
+     "spiel": 1,
+     "heim": "Köln",
+     "gast": "Basel",
+     "datum": "2027-03-22"
+    },
+    {
+     "spiel": 2,
+     "heim": "Freiburg",
+     "gast": "Graz",
+     "datum": "2027-03-23"
+    },
+    {
+     "spiel": 3,
+     "heim": "Zürich",
+     "gast": "Leipzig",
+     "datum": "2027-03-24"
+    },
+    {
+     "spiel": 4,
+     "heim": "Salzburg",
+     "gast": "München",
+     "datum": "2027-03-25"
+    },
+    {
+     "spiel": 5,
+     "heim": "Luzern",
+     "gast": "Wien",
+     "datum": "2027-03-26"
+    },
+    {
+     "spiel": 6,
+     "heim": "Bern",
+     "gast": "Hamburg",
+     "datum": "2027-03-27"
+    },
+    {
+     "spiel": 7,
+     "heim": "Linz",
+     "gast": "Innsbruck",
+     "datum": "2027-03-28"
+    }
+   ]
+  }
+ ],
+ "regeln": "Woche 1 geprüft: kein Gleichstand im Winter-Thema. Ab Spieltag 2 wird die Reihenfolge der Spieltage je nach Wochenthema so getauscht, dass kein Gleichstand entsteht."
+}

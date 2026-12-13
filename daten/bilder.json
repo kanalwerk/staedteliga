@@ -1,0 +1,70 @@
+{
+ "St. Gallen": {
+  "datei": "img/stgallen.jpg",
+  "pos": "50% 45%"
+ },
+ "Salzburg": {
+  "datei": "img/salzburg.jpg",
+  "pos": "50% 40%"
+ },
+ "Leipzig": {
+  "datei": "img/leipzig.jpg",
+  "pos": "50% 50%"
+ },
+ "Innsbruck": {
+  "datei": "img/innsbruck.jpg",
+  "pos": "50% 30%"
+ },
+ "Köln": {
+  "datei": "img/koeln.jpg",
+  "pos": "50% 30%"
+ },
+ "Bern": {
+  "datei": "img/bern.jpg",
+  "pos": "50% 35%"
+ },
+ "Basel": {
+  "datei": "img/basel.jpg",
+  "pos": "50% 40%",
+  "quelle": "Pixabay #4971620"
+ },
+ "Freiburg": {
+  "datei": "img/freiburg.jpg",
+  "pos": "50% 45%",
+  "quelle": "Pixabay #1695648"
+ },
+ "Zürich": {
+  "datei": "img/zuerich.jpg",
+  "pos": "50% 40%",
+  "quelle": "Pixabay #6594460"
+ },
+ "München": {
+  "datei": "img/muenchen.jpg",
+  "pos": "50% 35%",
+  "quelle": "Pixabay #4289068"
+ },
+ "Luzern": {
+  "datei": "img/luzern.jpg",
+  "pos": "50% 40%",
+  "quelle": "Pixabay #4340262"
+ },
+ "Wien": {
+  "datei": "img/wien.jpg",
+  "pos": "50% 35%",
+  "quelle": "Pixabay #1567865"
+ },
+ "Hamburg": {
+  "datei": "img/hamburg.jpg",
+  "pos": "50% 45%",
+  "quelle": "Pixabay #4570577"
+ },
+ "Graz": {
+  "datei": "img/graz.jpg",
+  "pos": "50% 45%"
+ },
+ "Linz": {
+  "datei": "img/linz.jpg",
+  "pos": "50% 50%",
+  "quelle": "Pixabay #5038984"
+ }
+}

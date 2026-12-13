@@ -1,0 +1,182 @@
+{
+ "thema": "Winter",
+ "zeitraum": "Winter 2024/25 (Dez–Feb)",
+ "motto": "Welche Stadt ist winterlicher?",
+ "abruf": "2026-12-04",
+ "kennzahlen": {
+  "tiefstwert": {
+   "frage": "Wo wurde es am kältesten?",
+   "kurz": "Tiefstwert",
+   "einheit": "°C",
+   "sieg": "weniger",
+   "dezimalen": 1,
+   "symbol": "thermometer",
+   "hinweis": "tiefster gemessener Wert",
+   "satz": "In {s} wurde es kälter"
+  },
+  "frosttage": {
+   "frage": "Wo gab es öfter Minusgrade?",
+   "kurz": "Tage mit Minusgraden",
+   "einheit": "Tage",
+   "sieg": "mehr",
+   "dezimalen": 0,
+   "symbol": "frost",
+   "hinweis": "Tage, an denen es unter 0 °C fiel",
+   "satz": "{s} hatte öfter Minusgrade"
+  },
+  "eistage": {
+   "frage": "Wo gab es mehr Dauerfrost?",
+   "kurz": "Dauerfrost-Tage",
+   "einheit": "Tage",
+   "sieg": "mehr",
+   "dezimalen": 0,
+   "symbol": "eiszapfen",
+   "hinweis": "Dauerfrost: den ganzen Tag unter 0 °C",
+   "satz": "{s} hatte mehr Dauerfrost"
+  }
+ },
+ "staedte": {
+  "Zürich": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Zürich/Fluntern",
+   "werte": {
+    "eistage": 9,
+    "frosttage": 47,
+    "tiefstwert": -6.1
+   }
+  },
+  "Basel": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Basel/Binningen",
+   "werte": {
+    "eistage": 1,
+    "frosttage": 37,
+    "tiefstwert": -6.4
+   }
+  },
+  "Bern": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Bern/Zollikofen",
+   "werte": {
+    "eistage": 9,
+    "frosttage": 61,
+    "tiefstwert": -7.1
+   }
+  },
+  "Luzern": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Luzern",
+   "werte": {
+    "eistage": 5,
+    "frosttage": 41,
+    "tiefstwert": -4.1
+   }
+  },
+  "St. Gallen": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, St. Gallen",
+   "werte": {
+    "eistage": 18,
+    "frosttage": 57,
+    "tiefstwert": -8.2
+   }
+  },
+  "Wien": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Wien Hohe Warte",
+   "werte": {
+    "eistage": 7,
+    "frosttage": 47,
+    "tiefstwert": -8.3
+   }
+  },
+  "Graz": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Graz Universität",
+   "werte": {
+    "eistage": 6,
+    "frosttage": 55,
+    "tiefstwert": -8.3
+   }
+  },
+  "Linz": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Linz Stadt",
+   "werte": {
+    "eistage": 5,
+    "frosttage": 52,
+    "tiefstwert": -6.5
+   }
+  },
+  "Salzburg": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Salzburg Flughafen",
+   "werte": {
+    "eistage": 2,
+    "frosttage": 53,
+    "tiefstwert": -10.9
+   }
+  },
+  "Innsbruck": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Innsbruck Universität",
+   "werte": {
+    "eistage": 2,
+    "frosttage": 57,
+    "tiefstwert": -9.8
+   }
+  },
+  "München": {
+   "land": "DE",
+   "quelle": "DWD, München-Stadt",
+   "werte": {
+    "eistage": 7,
+    "frosttage": 51,
+    "tiefstwert": -6.5
+   }
+  },
+  "Hamburg": {
+   "land": "DE",
+   "quelle": "DWD, Hamburg-Fuhlsbüttel",
+   "werte": {
+    "eistage": 2,
+    "frosttage": 37,
+    "tiefstwert": -9.9
+   }
+  },
+  "Köln": {
+   "land": "DE",
+   "quelle": "DWD, Köln/Bonn",
+   "werte": {
+    "eistage": 0,
+    "frosttage": 38,
+    "tiefstwert": -6.8
+   }
+  },
+  "Leipzig": {
+   "land": "DE",
+   "quelle": "DWD, Leipzig-Holzhausen",
+   "werte": {
+    "eistage": 4,
+    "frosttage": 40,
+    "tiefstwert": -11.8
+   }
+  },
+  "Freiburg": {
+   "land": "DE",
+   "quelle": "DWD, Freiburg",
+   "werte": {
+    "eistage": 5,
+    "frosttage": 46,
+    "tiefstwert": -7.9
+   }
+  }
+ },
+ "quellen_url": {
+  "CH": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Monatswerte tnd00xm0, tnd00nm0, tre200mn)",
+  "AT": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (tage_eis, tage_frost, tlmin)",
+  "DE": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (TXK, TNK aus Tageswerten)"
+ },
+ "sieger_titel": "{s} ist winterlicher",
+ "motto_hervor": "winterlicher"
+}

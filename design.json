@@ -1,0 +1,39 @@
+{
+ "kanal": "Städteliga",
+ "handle": "@staedteliga",
+ "wortmarke": "Städteliga",
+ "sprache": "de-CH",
+ "schweizer_schreibweise": true,
+ "zahlformat": {
+  "tausender": "’",
+  "dezimal": ","
+ },
+ "stichwort": "TIPP",
+ "schrift": {
+  "titel": "Inter Display",
+  "text": "Inter"
+ },
+ "symbole": {
+  "pokal": "<path d=\"M28 14 H72 V36 A22 22 0 0 1 28 36 Z\" fill=\"currentColor\"/><path d=\"M28 20 H14 V30 A14 14 0 0 0 28 42 M72 20 H86 V30 A14 14 0 0 1 72 42\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"6\"/><rect x=\"44\" y=\"56\" width=\"12\" height=\"16\" fill=\"currentColor\"/><rect x=\"30\" y=\"72\" width=\"40\" height=\"12\" rx=\"3\" fill=\"currentColor\"/>"
+ },
+ "_name": "Stadtplan",
+ "radius": 28,
+ "farben": {
+  "hell": "#F4F1E8",
+  "dunkel": "#1F2A30",
+  "ged_hell": "#6B6A5E",
+  "ged_dunkel": "#A9B3AE",
+  "flaeche_hell": "#FFFFFF",
+  "flaeche_dunkel": "#2A373E",
+  "akzent": "#F2C14E",
+  "akzent_text": "#1F2A30",
+  "heim": "#0E8C8C",
+  "gast": "#D9603B",
+  "tint": 0.5,
+  "option": [
+   "#0E8C8C",
+   "#D9603B"
+  ],
+  "richtig": "#0E8C8C"
+ }
+}
