@@ -1,0 +1,409 @@
+{
+ "datum": "2026-12-14",
+ "thema": "Leipzig gegen Salzburg (Winter)",
+ "quellen": [
+  {
+   "titel": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Monatswerte tnd00xm0, tnd00nm0, tre200mn)",
+   "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Monatswerte tnd00xm0, tnd00nm0, tre200mn)"
+  },
+  {
+   "titel": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (tage_eis, tage_frost, tlmin)",
+   "url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (tage_eis, tage_frost, tlmin)"
+  },
+  {
+   "titel": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (TXK, TNK aus Tageswerten)",
+   "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (TXK, TNK aus Tageswerten)"
+  }
+ ],
+ "reel": {
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "schleife": true,
+  "szenen": [
+   {
+    "dauer": 2.4,
+    "folie": {
+     "layout": "duell",
+     "label": "Spieltag 1 · Spiel 1",
+     "thema_label": "Welche Stadt ist winterlicher?",
+     "thema_hervor": "winterlicher",
+     "heim": {
+      "name": "Leipzig",
+      "land": "DE",
+      "bild": "../../img/leipzig.jpg",
+      "bild_pos": "50% 50%"
+     },
+     "gast": {
+      "name": "Salzburg",
+      "land": "AT",
+      "bild": "../../img/salzburg.jpg",
+      "bild_pos": "50% 40%"
+     },
+     "mitte": "gegen"
+    }
+   },
+   {
+    "dauer": 6.2,
+    "folie": {
+     "layout": "fragen",
+     "label": "Spieltag 1 · Spiel 1 · 3 Runden",
+     "symbol": "pokal",
+     "headline": "Welche Stadt ist winterlicher?",
+     "fragen": [
+      {
+       "symbol": "thermometer",
+       "frage": "Wo wurde es am kältesten?"
+      },
+      {
+       "symbol": "frost",
+       "frage": "Wo gab es öfter Minusgrade?"
+      },
+      {
+       "symbol": "eiszapfen",
+       "frage": "Wo gab es mehr Dauerfrost?"
+      }
+     ],
+     "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 1 von 3",
+     "symbol": "thermometer",
+     "nr": 1,
+     "headline": "Wo wurde es am kältesten?",
+     "einheit": "°C",
+     "dezimalen": 1,
+     "heim": {
+      "name": "Leipzig",
+      "wert": -11.8
+     },
+     "gast": {
+      "name": "Salzburg",
+      "wert": -10.9
+     },
+     "sieger": "heim",
+     "stand_vorher": {
+      "heim": 0,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "runden": [
+      "heim",
+      null,
+      null
+     ],
+     "quelle": "DWD, Leipzig-Holzhausen · GeoSphere Austria, Salzburg Flughafen · Winter 2024/25 (Dez–Feb)",
+     "hinweis": "tiefster gemessener Wert"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 2 von 3",
+     "symbol": "frost",
+     "nr": 2,
+     "headline": "Wo gab es öfter Minusgrade?",
+     "einheit": "Tage",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Leipzig",
+      "wert": 40
+     },
+     "gast": {
+      "name": "Salzburg",
+      "wert": 53
+     },
+     "sieger": "gast",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "runden": [
+      "heim",
+      "gast",
+      null
+     ],
+     "quelle": "DWD, Leipzig-Holzhausen · GeoSphere Austria, Salzburg Flughafen · Winter 2024/25 (Dez–Feb)",
+     "hinweis": "Tage, an denen es unter 0 °C fiel"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 3 von 3",
+     "symbol": "eiszapfen",
+     "nr": 3,
+     "headline": "Wo gab es mehr Dauerfrost?",
+     "einheit": "Tage",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Leipzig",
+      "wert": 4
+     },
+     "gast": {
+      "name": "Salzburg",
+      "wert": 2
+     },
+     "sieger": "heim",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "stand_nachher": {
+      "heim": 2,
+      "gast": 1
+     },
+     "runden": [
+      "heim",
+      "gast",
+      "heim"
+     ],
+     "quelle": "DWD, Leipzig-Holzhausen · GeoSphere Austria, Salzburg Flughafen · Winter 2024/25 (Dez–Feb)",
+     "hinweis": "Dauerfrost: den ganzen Tag unter 0 °C"
+    }
+   },
+   {
+    "dauer": 2.6,
+    "folie": {
+     "layout": "endstand",
+     "label": "Endstand",
+     "symbol": "pokal",
+     "heim": {
+      "name": "Leipzig",
+      "punkte": 2
+     },
+     "gast": {
+      "name": "Salzburg",
+      "punkte": 1
+     },
+     "headline": "Leipzig ist winterlicher",
+     "unter": "Salzburg hatte öfter Minusgrade – doch 2 von 3 Runden und 3 Punkte gehen an Leipzig."
+    }
+   },
+   {
+    "dauer": 5.5,
+    "folie": {
+     "layout": "tipp",
+     "label": "Morgen · Spiel 2",
+     "frage": "Wer gewinnt?",
+     "heim": {
+      "name": "Basel"
+     },
+     "gast": {
+      "name": "Freiburg"
+     },
+     "aufruf": "Schreib einfach den Namen der Stadt in die Kommentare.",
+     "teilen": "Schick das jemandem aus Leipzig oder Salzburg."
+    }
+   }
+  ]
+ },
+ "karussell": {
+  "format": "karte",
+  "datei": "karussell_{n}.png",
+  "folien": [
+   {
+    "layout": "duell",
+    "label": "Spieltag 1 · Spiel 1",
+    "thema_label": "Welche Stadt ist winterlicher?",
+    "thema_hervor": "winterlicher",
+    "heim": {
+     "name": "Leipzig",
+     "land": "DE",
+     "bild": "../../img/leipzig.jpg",
+     "bild_pos": "50% 50%"
+    },
+    "gast": {
+     "name": "Salzburg",
+     "land": "AT",
+     "bild": "../../img/salzburg.jpg",
+     "bild_pos": "50% 40%"
+    },
+    "mitte": "gegen"
+   },
+   {
+    "layout": "fragen",
+    "label": "Spieltag 1 · Spiel 1 · 3 Runden",
+    "symbol": "pokal",
+    "headline": "Welche Stadt ist winterlicher?",
+    "fragen": [
+     {
+      "symbol": "thermometer",
+      "frage": "Wo wurde es am kältesten?"
+     },
+     {
+      "symbol": "frost",
+      "frage": "Wo gab es öfter Minusgrade?"
+     },
+     {
+      "symbol": "eiszapfen",
+      "frage": "Wo gab es mehr Dauerfrost?"
+     }
+    ],
+    "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 1 von 3",
+    "symbol": "thermometer",
+    "nr": 1,
+    "headline": "Wo wurde es am kältesten?",
+    "einheit": "°C",
+    "dezimalen": 1,
+    "heim": {
+     "name": "Leipzig",
+     "wert": -11.8
+    },
+    "gast": {
+     "name": "Salzburg",
+     "wert": -10.9
+    },
+    "sieger": "heim",
+    "stand_vorher": {
+     "heim": 0,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "runden": [
+     "heim",
+     null,
+     null
+    ],
+    "quelle": "DWD, Leipzig-Holzhausen · GeoSphere Austria, Salzburg Flughafen · Winter 2024/25 (Dez–Feb)",
+    "hinweis": "tiefster gemessener Wert"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 2 von 3",
+    "symbol": "frost",
+    "nr": 2,
+    "headline": "Wo gab es öfter Minusgrade?",
+    "einheit": "Tage",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Leipzig",
+     "wert": 40
+    },
+    "gast": {
+     "name": "Salzburg",
+     "wert": 53
+    },
+    "sieger": "gast",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "runden": [
+     "heim",
+     "gast",
+     null
+    ],
+    "quelle": "DWD, Leipzig-Holzhausen · GeoSphere Austria, Salzburg Flughafen · Winter 2024/25 (Dez–Feb)",
+    "hinweis": "Tage, an denen es unter 0 °C fiel"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 3 von 3",
+    "symbol": "eiszapfen",
+    "nr": 3,
+    "headline": "Wo gab es mehr Dauerfrost?",
+    "einheit": "Tage",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Leipzig",
+     "wert": 4
+    },
+    "gast": {
+     "name": "Salzburg",
+     "wert": 2
+    },
+    "sieger": "heim",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "stand_nachher": {
+     "heim": 2,
+     "gast": 1
+    },
+    "runden": [
+     "heim",
+     "gast",
+     "heim"
+    ],
+    "quelle": "DWD, Leipzig-Holzhausen · GeoSphere Austria, Salzburg Flughafen · Winter 2024/25 (Dez–Feb)",
+    "hinweis": "Dauerfrost: den ganzen Tag unter 0 °C"
+   },
+   {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Leipzig",
+     "punkte": 2
+    },
+    "gast": {
+     "name": "Salzburg",
+     "punkte": 1
+    },
+    "headline": "Leipzig ist winterlicher",
+    "unter": "Salzburg hatte öfter Minusgrade – doch 2 von 3 Runden und 3 Punkte gehen an Leipzig."
+   }
+  ]
+ },
+ "bilder": [
+  {
+   "datei": "story.png",
+   "format": "story",
+   "folie": {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Leipzig",
+     "punkte": 2
+    },
+    "gast": {
+     "name": "Salzburg",
+     "punkte": 1
+    },
+    "headline": "Leipzig ist winterlicher",
+    "unter": "Morgen: Basel gegen Freiburg – wer gewinnt?"
+   }
+  }
+ ],
+ "bildunterschrift": "Leipzig oder Salzburg: Welche Stadt ist winterlicher?\nSpieltag 1 · Spiel 1 der Städteliga: 3 Runden, 3 Punkte – wer holt sie? Die Auflösung kommt im Reel.\nMorgen: Basel gegen Freiburg. Wer gewinnt? Schreib einfach den Namen der Stadt in die Kommentare.\nSchick das jemandem aus Leipzig oder Salzburg.\n\nQuellen: DWD, Leipzig-Holzhausen; GeoSphere Austria, Salzburg Flughafen; Winter 2024/25 (Dez–Feb).\nMit KI erstellt.\n#leipzig #salzburg #winter #städteliga",
+ "spiel": {
+  "heim": "Leipzig",
+  "gast": "Salzburg",
+  "stand": [
+   2,
+   1
+  ],
+  "sieger": "Leipzig",
+  "kennzahlen": [
+   "tiefstwert",
+   "frosttage",
+   "eistage"
+  ]
+ }
+}

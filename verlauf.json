@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "datum": "2026-12-14",
+    "spieltag": 1,
+    "spiel": 1,
+    "heim": "Leipzig",
+    "gast": "Salzburg",
+    "stand": [
+      2,
+      1
+    ],
+    "sieger": "Leipzig",
+    "musik": "Travel Motivation"
+  }
+]
