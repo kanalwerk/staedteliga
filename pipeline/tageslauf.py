@@ -63,16 +63,19 @@ dauer = round(sum(s["dauer"] for s in post["reel"]["szenen"]), 1)
 musik = None; wav = out / "musik.wav"
 if not a.ohne_musik:
     verlauf = json.loads((R / "verlauf.json").read_text()) if (R / "verlauf.json").exists() else []
-    nicht = [e.get("musik", {}).get("titel", "") for e in verlauf
-             if e.get("datum", "") >= str(D - dt.timedelta(days=7)) and e.get("musik", {}).get("titel")]
+    def _titel(e):  # verlauf.json: musik als Text oder als {"titel": …}
+        m = e.get("musik")
+        return m.get("titel", "") if isinstance(m, dict) else (m or "")
+    nicht = [_titel(e) for e in verlauf if e.get("datum", "") >= str(D - dt.timedelta(days=7)) and _titel(e)]
     for art in ("katalog", "ersatz"):
         if art == "katalog" and not pathlib.Path(a.musik).exists():
             continue
         c = [sys.executable, str(P / "musik.py"), art]
         c += [a.musik] if art == "katalog" else []
-        c += ["--stimmung", "ruhig", "--dauer", str(dauer), str(wav)]
+        c += ["--stimmung", "ruhig", "--dauer", str(dauer)]
         c += ["--nicht", ",".join(nicht)] if (art == "katalog" and nicht) else []
         c += ["--seed", D.strftime("%Y%m%d")] if art == "ersatz" else []
+        c += [str(wav)]  # musik.py liest die Ausgabedatei als letztes Argument
         r = subprocess.run(c, capture_output=True, text=True)
         if r.returncode == 0 and wav.exists():
             musik = json.loads(r.stdout.strip().splitlines()[-1]); break

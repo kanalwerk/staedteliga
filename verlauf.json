@@ -11,5 +11,18 @@
     ],
     "sieger": "Leipzig",
     "musik": "Travel Motivation"
+  },
+  {
+    "datum": "2026-12-15",
+    "spieltag": 1,
+    "spiel": 2,
+    "heim": "Basel",
+    "gast": "Freiburg",
+    "stand": [
+      0,
+      3
+    ],
+    "sieger": "Freiburg",
+    "musik": "Wildflower (Instrumental)"
   }
 ]
