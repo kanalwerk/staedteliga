@@ -24,5 +24,18 @@
     ],
     "sieger": "Freiburg",
     "musik": "Wildflower (Instrumental)"
+  },
+  {
+    "datum": "2026-12-16",
+    "spieltag": 1,
+    "spiel": 3,
+    "heim": "Köln",
+    "gast": "Zürich",
+    "stand": [
+      1,
+      2
+    ],
+    "sieger": "Zürich",
+    "musik": "Europa"
   }
 ]
