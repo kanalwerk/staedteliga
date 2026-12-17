@@ -486,7 +486,7 @@ def l_duell(f, d, fmt, base):
             pos = f"top:{90}px"
         land = f'<span class="sl-land">{esc(t.get("land", ""))}</span>' if t.get("land") else ""
         teile.append(f'<div class="sl-half sl-{key}" style="top:{top}px;height:{halb}px">{img}<div class="sl-tint"></div>'
-                     f'<div class="sl-tint2"></div><div class="sl-stadt" style="{pos}">{land}'
+                     f'<div class="sl-tint2"></div><div class="sl-stadt" data-box="stadt-{key}" data-nur-breite style="{pos}">{land}'
                      f'<div class="sl-name" data-fit="0.5">{esc(t.get("name", ""))}</div></div></div>')
     oben = ""
     if f.get("label") or f.get("thema_label"):

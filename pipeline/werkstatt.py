@@ -84,7 +84,7 @@ FIT_JS = r"""
     return b.getBoundingClientRect().right; };
   const zuBreit = (els, box) => { const rb = box.getBoundingClientRect().right;
     return els.some(el => textRechts(el) > Math.min(kante(el), rb) + 1.5); };
-  const zuHoch = (box) => box.scrollHeight > box.clientHeight + 1;
+  const zuHoch = (box) => !('nurBreite' in box.dataset) && box.scrollHeight > box.clientHeight + 1;  // data-nur-breite: nur Breite prüfen
   document.querySelectorAll('[data-box]').forEach(box => {
     const els = [...box.querySelectorAll('[data-fit]')];
     const basis = els.map(el => parseFloat(getComputedStyle(el).fontSize));

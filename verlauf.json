@@ -37,5 +37,18 @@
     ],
     "sieger": "Zürich",
     "musik": "Europa"
+  },
+  {
+    "datum": "2026-12-17",
+    "spieltag": 1,
+    "spiel": 4,
+    "heim": "München",
+    "gast": "Luzern",
+    "stand": [
+      3,
+      0
+    ],
+    "sieger": "München",
+    "musik": "Clear Signal"
   }
 ]
