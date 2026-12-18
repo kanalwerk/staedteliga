@@ -109,7 +109,7 @@ body{{font-family:'{tx}';-webkit-font-smoothing:antialiased;font-kerning:normal}
 .pt{{font-weight:700;font-size:.62em;letter-spacing:.14em;text-transform:uppercase;color:var(--ged);margin-bottom:.22em}}
 .fuss{{flex:none;display:flex;justify-content:space-between;align-items:flex-end;gap:40px;padding-top:{px(22)}px;
   border-top:2px solid var(--li)}}
-.quelle{{font-size:{px(23)}px;line-height:1.4;color:var(--ged);max-width:{px(660)}px}}
+.quelle{{font-size:{px(23)}px;line-height:1.4;color:var(--ged);flex:1 1 0;min-width:0}}
 .wm{{font-family:'{ti}';font-weight:800;font-size:{px(36)}px;letter-spacing:-.02em;white-space:nowrap;margin-left:auto}}
 .hg-bild{{position:absolute;inset:0;overflow:hidden}}
 .hg-bild img,.kbild img,.half img{{width:100%;height:100%;object-fit:cover;display:block}}

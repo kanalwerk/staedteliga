@@ -1,0 +1,409 @@
+{
+ "datum": "2026-12-18",
+ "thema": "Innsbruck gegen Bern (Winter)",
+ "quellen": [
+  {
+   "titel": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Monatswerte tnd00xm0, tnd00nm0, tre200mn)",
+   "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Monatswerte tnd00xm0, tnd00nm0, tre200mn)"
+  },
+  {
+   "titel": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (tage_eis, tage_frost, tlmin)",
+   "url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (tage_eis, tage_frost, tlmin)"
+  },
+  {
+   "titel": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (TXK, TNK aus Tageswerten)",
+   "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (TXK, TNK aus Tageswerten)"
+  }
+ ],
+ "reel": {
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "schleife": true,
+  "szenen": [
+   {
+    "dauer": 2.4,
+    "folie": {
+     "layout": "duell",
+     "label": "Spieltag 1 · Spiel 5",
+     "thema_label": "Welche Stadt ist winterlicher?",
+     "thema_hervor": "winterlicher",
+     "heim": {
+      "name": "Innsbruck",
+      "land": "AT",
+      "bild": "../../img/innsbruck.jpg",
+      "bild_pos": "50% 30%"
+     },
+     "gast": {
+      "name": "Bern",
+      "land": "CH",
+      "bild": "../../img/bern.jpg",
+      "bild_pos": "50% 35%"
+     },
+     "mitte": "gegen"
+    }
+   },
+   {
+    "dauer": 6.2,
+    "folie": {
+     "layout": "fragen",
+     "label": "Spieltag 1 · Spiel 5 · 3 Runden",
+     "symbol": "pokal",
+     "headline": "Welche Stadt ist winterlicher?",
+     "fragen": [
+      {
+       "symbol": "thermometer",
+       "frage": "Wo wurde es am kältesten?"
+      },
+      {
+       "symbol": "frost",
+       "frage": "Wo gab es öfter Minusgrade?"
+      },
+      {
+       "symbol": "eiszapfen",
+       "frage": "Wo gab es mehr Dauerfrost?"
+      }
+     ],
+     "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 1 von 3",
+     "symbol": "thermometer",
+     "nr": 1,
+     "headline": "Wo wurde es am kältesten?",
+     "einheit": "°C",
+     "dezimalen": 1,
+     "heim": {
+      "name": "Innsbruck",
+      "wert": -9.8
+     },
+     "gast": {
+      "name": "Bern",
+      "wert": -7.1
+     },
+     "sieger": "heim",
+     "stand_vorher": {
+      "heim": 0,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "runden": [
+      "heim",
+      null,
+      null
+     ],
+     "quelle": "GeoSphere Austria, Innsbruck Universität · MeteoSchweiz, Bern-Zollikofen · Dez. 2024–Feb. 2025",
+     "hinweis": "tiefster gemessener Wert"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 2 von 3",
+     "symbol": "frost",
+     "nr": 2,
+     "headline": "Wo gab es öfter Minusgrade?",
+     "einheit": "Tage",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Innsbruck",
+      "wert": 57
+     },
+     "gast": {
+      "name": "Bern",
+      "wert": 61
+     },
+     "sieger": "gast",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "runden": [
+      "heim",
+      "gast",
+      null
+     ],
+     "quelle": "GeoSphere Austria, Innsbruck Universität · MeteoSchweiz, Bern-Zollikofen · Dez. 2024–Feb. 2025",
+     "hinweis": "Tage, an denen es unter 0 °C fiel"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 3 von 3",
+     "symbol": "eiszapfen",
+     "nr": 3,
+     "headline": "Wo gab es mehr Dauerfrost?",
+     "einheit": "Tage",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Innsbruck",
+      "wert": 2
+     },
+     "gast": {
+      "name": "Bern",
+      "wert": 9
+     },
+     "sieger": "gast",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 2
+     },
+     "runden": [
+      "heim",
+      "gast",
+      "gast"
+     ],
+     "quelle": "GeoSphere Austria, Innsbruck Universität · MeteoSchweiz, Bern-Zollikofen · Dez. 2024–Feb. 2025",
+     "hinweis": "Dauerfrost: den ganzen Tag unter 0 °C"
+    }
+   },
+   {
+    "dauer": 2.6,
+    "folie": {
+     "layout": "endstand",
+     "label": "Endstand",
+     "symbol": "pokal",
+     "heim": {
+      "name": "Innsbruck",
+      "punkte": 1
+     },
+     "gast": {
+      "name": "Bern",
+      "punkte": 2
+     },
+     "headline": "Bern ist winterlicher",
+     "unter": "In Innsbruck wurde es kälter – doch 2 von 3 Runden und 3 Punkte gehen an Bern."
+    }
+   },
+   {
+    "dauer": 5.5,
+    "folie": {
+     "layout": "tipp",
+     "label": "Morgen · Spiel 6",
+     "frage": "Wer gewinnt?",
+     "heim": {
+      "name": "Graz"
+     },
+     "gast": {
+      "name": "St. Gallen"
+     },
+     "aufruf": "Schreib einfach den Namen der Stadt in die Kommentare.",
+     "teilen": "Schick das jemandem aus Innsbruck oder Bern."
+    }
+   }
+  ]
+ },
+ "karussell": {
+  "format": "karte",
+  "datei": "karussell_{n}.png",
+  "folien": [
+   {
+    "layout": "duell",
+    "label": "Spieltag 1 · Spiel 5",
+    "thema_label": "Welche Stadt ist winterlicher?",
+    "thema_hervor": "winterlicher",
+    "heim": {
+     "name": "Innsbruck",
+     "land": "AT",
+     "bild": "../../img/innsbruck.jpg",
+     "bild_pos": "50% 30%"
+    },
+    "gast": {
+     "name": "Bern",
+     "land": "CH",
+     "bild": "../../img/bern.jpg",
+     "bild_pos": "50% 35%"
+    },
+    "mitte": "gegen"
+   },
+   {
+    "layout": "fragen",
+    "label": "Spieltag 1 · Spiel 5 · 3 Runden",
+    "symbol": "pokal",
+    "headline": "Welche Stadt ist winterlicher?",
+    "fragen": [
+     {
+      "symbol": "thermometer",
+      "frage": "Wo wurde es am kältesten?"
+     },
+     {
+      "symbol": "frost",
+      "frage": "Wo gab es öfter Minusgrade?"
+     },
+     {
+      "symbol": "eiszapfen",
+      "frage": "Wo gab es mehr Dauerfrost?"
+     }
+    ],
+    "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 1 von 3",
+    "symbol": "thermometer",
+    "nr": 1,
+    "headline": "Wo wurde es am kältesten?",
+    "einheit": "°C",
+    "dezimalen": 1,
+    "heim": {
+     "name": "Innsbruck",
+     "wert": -9.8
+    },
+    "gast": {
+     "name": "Bern",
+     "wert": -7.1
+    },
+    "sieger": "heim",
+    "stand_vorher": {
+     "heim": 0,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "runden": [
+     "heim",
+     null,
+     null
+    ],
+    "quelle": "GeoSphere Austria, Innsbruck Universität · MeteoSchweiz, Bern/Zollikofen · Winter 2024/25 (Dez–Feb)",
+    "hinweis": "tiefster gemessener Wert"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 2 von 3",
+    "symbol": "frost",
+    "nr": 2,
+    "headline": "Wo gab es öfter Minusgrade?",
+    "einheit": "Tage",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Innsbruck",
+     "wert": 57
+    },
+    "gast": {
+     "name": "Bern",
+     "wert": 61
+    },
+    "sieger": "gast",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "runden": [
+     "heim",
+     "gast",
+     null
+    ],
+    "quelle": "GeoSphere Austria, Innsbruck Universität · MeteoSchweiz, Bern/Zollikofen · Winter 2024/25 (Dez–Feb)",
+    "hinweis": "Tage, an denen es unter 0 °C fiel"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 3 von 3",
+    "symbol": "eiszapfen",
+    "nr": 3,
+    "headline": "Wo gab es mehr Dauerfrost?",
+    "einheit": "Tage",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Innsbruck",
+     "wert": 2
+    },
+    "gast": {
+     "name": "Bern",
+     "wert": 9
+    },
+    "sieger": "gast",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 2
+    },
+    "runden": [
+     "heim",
+     "gast",
+     "gast"
+    ],
+    "quelle": "GeoSphere Austria, Innsbruck Universität · MeteoSchweiz, Bern/Zollikofen · Winter 2024/25 (Dez–Feb)",
+    "hinweis": "Dauerfrost: den ganzen Tag unter 0 °C"
+   },
+   {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Innsbruck",
+     "punkte": 1
+    },
+    "gast": {
+     "name": "Bern",
+     "punkte": 2
+    },
+    "headline": "Bern ist winterlicher",
+    "unter": "In Innsbruck wurde es kälter – doch 2 von 3 Runden und 3 Punkte gehen an Bern."
+   }
+  ]
+ },
+ "bilder": [
+  {
+   "datei": "story.png",
+   "format": "story",
+   "folie": {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Innsbruck",
+     "punkte": 1
+    },
+    "gast": {
+     "name": "Bern",
+     "punkte": 2
+    },
+    "headline": "Bern ist winterlicher",
+    "unter": "Morgen: Graz gegen St. Gallen – wer gewinnt?"
+   }
+  }
+ ],
+ "bildunterschrift": "Innsbruck oder Bern: Welche Stadt ist winterlicher?\nSpieltag 1 · Spiel 5 der Städteliga: 3 Runden, 3 Punkte – wer holt sie? Die Auflösung kommt im Reel.\nMorgen: Graz gegen St. Gallen. Wer gewinnt? Schreib einfach den Namen der Stadt in die Kommentare.\nSchick das jemandem aus Innsbruck oder Bern.\n\nQuellen: GeoSphere Austria, Innsbruck Universität; MeteoSchweiz, Bern/Zollikofen; Winter 2024/25 (Dez–Feb).\nMit KI erstellt.\n#innsbruck #bern #winter #städteliga",
+ "spiel": {
+  "heim": "Innsbruck",
+  "gast": "Bern",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "Bern",
+  "kennzahlen": [
+   "tiefstwert",
+   "frosttage",
+   "eistage"
+  ]
+ }
+}

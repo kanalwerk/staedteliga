@@ -50,5 +50,18 @@
     ],
     "sieger": "München",
     "musik": "Clear Signal"
+  },
+  {
+    "datum": "2026-12-18",
+    "spieltag": 1,
+    "spiel": 5,
+    "heim": "Innsbruck",
+    "gast": "Bern",
+    "stand": [
+      1,
+      2
+    ],
+    "sieger": "Bern",
+    "musik": "At World's End"
   }
 ]
