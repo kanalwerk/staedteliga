@@ -63,5 +63,18 @@
     ],
     "sieger": "Bern",
     "musik": "At World's End"
+  },
+  {
+    "datum": "2026-12-19",
+    "spieltag": 1,
+    "spiel": 6,
+    "heim": "Graz",
+    "gast": "St. Gallen",
+    "stand": [
+      1,
+      2
+    ],
+    "sieger": "St. Gallen",
+    "musik": "Smile (Instrumental)"
   }
 ]
