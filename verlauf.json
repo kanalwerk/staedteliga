@@ -76,5 +76,18 @@
     ],
     "sieger": "St. Gallen",
     "musik": "Smile (Instrumental)"
+  },
+  {
+    "datum": "2026-12-20",
+    "spieltag": 1,
+    "spiel": 7,
+    "heim": "Wien",
+    "gast": "Hamburg",
+    "stand": [
+      2,
+      1
+    ],
+    "sieger": "Wien",
+    "musik": "Mech Aria"
   }
 ]
