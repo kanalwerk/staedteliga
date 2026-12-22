@@ -1,0 +1,154 @@
+{
+ "thema": "Wetter",
+ "zeitraum": "Jahr 2025",
+ "motto": "Wo war das Wetter freundlicher?",
+ "abruf": "2026-12-22",
+ "kennzahlen": {
+  "sonnenstunden": {
+   "frage": "Wo schien die Sonne länger?",
+   "kurz": "Sonnenstunden",
+   "einheit": "Std.",
+   "sieg": "mehr",
+   "dezimalen": 0,
+   "symbol": "sonne",
+   "hinweis": "Sonnenscheindauer, Summe 2025",
+   "satz": "In {s} schien die Sonne länger"
+  },
+  "niederschlag": {
+   "frage": "Wo fiel weniger Niederschlag?",
+   "kurz": "Niederschlag",
+   "einheit": "mm",
+   "sieg": "weniger",
+   "dezimalen": 0,
+   "symbol": "regen",
+   "hinweis": "Regen und Schnee, Jahressumme",
+   "satz": "In {s} fiel weniger Niederschlag"
+  },
+  "regentage": {
+   "frage": "Wo gab es weniger nasse Tage?",
+   "kurz": "Nasse Tage",
+   "einheit": "Tage",
+   "sieg": "weniger",
+   "dezimalen": 0,
+   "symbol": "regen",
+   "hinweis": "Tage mit mindestens 1 mm Niederschlag",
+   "satz": "{s} hatte weniger nasse Tage"
+  },
+  "frosttage": {
+   "frage": "Wo gab es seltener Minusgrade?",
+   "kurz": "Tage mit Minusgraden",
+   "einheit": "Tage",
+   "sieg": "weniger",
+   "dezimalen": 0,
+   "symbol": "frost",
+   "hinweis": "Tage, an denen es unter 0 °C fiel",
+   "satz": "{s} hatte seltener Minusgrade"
+  }
+ },
+ "staedte": {
+  "Wien": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Wien Hohe Warte",
+   "werte": {
+    "niederschlag": 504,
+    "regentage": 81,
+    "frosttage": 57,
+    "sonnenstunden": 2033.0
+   }
+  },
+  "Graz": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Graz Universität",
+   "werte": {
+    "niederschlag": 771,
+    "regentage": 74,
+    "frosttage": 70
+   }
+  },
+  "Linz": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Linz Stadt",
+   "werte": {
+    "niederschlag": 757,
+    "regentage": 94,
+    "frosttage": 71,
+    "sonnenstunden": 1848.0
+   }
+  },
+  "Salzburg": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Salzburg Flughafen",
+   "werte": {
+    "niederschlag": 930,
+    "regentage": 107,
+    "frosttage": 86,
+    "sonnenstunden": 1994.0
+   }
+  },
+  "Innsbruck": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Innsbruck Universität",
+   "werte": {
+    "niederschlag": 764,
+    "regentage": 102,
+    "frosttage": 75,
+    "sonnenstunden": 2048.0
+   }
+  },
+  "München": {
+   "land": "DE",
+   "quelle": "DWD, München-Stadt",
+   "werte": {
+    "regentage": 107,
+    "frosttage": 75,
+    "niederschlag": 738.5,
+    "sonnenstunden": 2078.6
+   }
+  },
+  "Hamburg": {
+   "land": "DE",
+   "quelle": "DWD, Hamburg-Fuhlsbüttel",
+   "werte": {
+    "regentage": 101,
+    "frosttage": 67,
+    "niederschlag": 643.4
+   }
+  },
+  "Köln": {
+   "land": "DE",
+   "quelle": "DWD, Köln/Bonn",
+   "werte": {
+    "regentage": 101,
+    "frosttage": 64,
+    "niederschlag": 649.2,
+    "sonnenstunden": 1863.0
+   }
+  },
+  "Leipzig": {
+   "land": "DE",
+   "quelle": "DWD, Leipzig-Holzhausen",
+   "werte": {
+    "regentage": 93,
+    "frosttage": 73,
+    "niederschlag": 478.7
+   }
+  },
+  "Freiburg": {
+   "land": "DE",
+   "quelle": "DWD, Freiburg",
+   "werte": {
+    "regentage": 114,
+    "frosttage": 74,
+    "niederschlag": 1119.1,
+    "sonnenstunden": 1997.0
+   }
+  }
+ },
+ "quellen_url": {
+  "AT": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (so_h, rr, tage_rr_1, tage_frost)",
+  "DE": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (SDK, RSK, TNK aus Tageswerten)"
+ },
+ "sieger_titel": "{s} hatte das freundlichere Wetter",
+ "motto_hervor": "freundlicher",
+ "offen": "Schweizer Städte (MeteoSchweiz) noch nicht geladen; Graz und Leipzig ohne Sonnenstunden an der Station; Hamburg Sonnenstunden ausgelassen (10 Tage fehlen)."
+}

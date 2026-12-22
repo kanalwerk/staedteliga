@@ -1,0 +1,405 @@
+{
+ "datum": "2026-12-22",
+ "thema": "Salzburg gegen Köln (Wetter)",
+ "quellen": [
+  {
+   "titel": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (so_h, rr, tage_rr_1, tage_frost)",
+   "url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (so_h, rr, tage_rr_1, tage_frost)"
+  },
+  {
+   "titel": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (SDK, RSK, TNK aus Tageswerten)",
+   "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (SDK, RSK, TNK aus Tageswerten)"
+  }
+ ],
+ "reel": {
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "schleife": true,
+  "szenen": [
+   {
+    "dauer": 2.4,
+    "folie": {
+     "layout": "duell",
+     "label": "Spieltag 2 · Spiel 2",
+     "thema_label": "Wo war das Wetter freundlicher?",
+     "thema_hervor": "freundlicher",
+     "heim": {
+      "name": "Salzburg",
+      "land": "AT",
+      "bild": "../../img/salzburg.jpg",
+      "bild_pos": "50% 40%"
+     },
+     "gast": {
+      "name": "Köln",
+      "land": "DE",
+      "bild": "../../img/koeln.jpg",
+      "bild_pos": "50% 30%"
+     },
+     "mitte": "gegen"
+    }
+   },
+   {
+    "dauer": 6.2,
+    "folie": {
+     "layout": "fragen",
+     "label": "Spieltag 2 · Spiel 2 · 3 Runden",
+     "symbol": "pokal",
+     "headline": "Wo war das Wetter freundlicher?",
+     "fragen": [
+      {
+       "symbol": "sonne",
+       "frage": "Wo schien die Sonne länger?"
+      },
+      {
+       "symbol": "regen",
+       "frage": "Wo fiel weniger Niederschlag?"
+      },
+      {
+       "symbol": "regen",
+       "frage": "Wo gab es weniger nasse Tage?"
+      }
+     ],
+     "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 1 von 3",
+     "symbol": "sonne",
+     "nr": 1,
+     "headline": "Wo schien die Sonne länger?",
+     "einheit": "Std.",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Salzburg",
+      "wert": 1994.0
+     },
+     "gast": {
+      "name": "Köln",
+      "wert": 1863.0
+     },
+     "sieger": "heim",
+     "stand_vorher": {
+      "heim": 0,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "runden": [
+      "heim",
+      null,
+      null
+     ],
+     "quelle": "GeoSphere Austria, Salzburg Flughafen · DWD, Köln/Bonn · Jahr 2025",
+     "hinweis": "Sonnenscheindauer, Summe 2025"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 2 von 3",
+     "symbol": "regen",
+     "nr": 2,
+     "headline": "Wo fiel weniger Niederschlag?",
+     "einheit": "mm",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Salzburg",
+      "wert": 930
+     },
+     "gast": {
+      "name": "Köln",
+      "wert": 649.2
+     },
+     "sieger": "gast",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "runden": [
+      "heim",
+      "gast",
+      null
+     ],
+     "quelle": "GeoSphere Austria, Salzburg Flughafen · DWD, Köln/Bonn · Jahr 2025",
+     "hinweis": "Regen und Schnee, Jahressumme"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 3 von 3",
+     "symbol": "regen",
+     "nr": 3,
+     "headline": "Wo gab es weniger nasse Tage?",
+     "einheit": "Tage",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Salzburg",
+      "wert": 107
+     },
+     "gast": {
+      "name": "Köln",
+      "wert": 101
+     },
+     "sieger": "gast",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 2
+     },
+     "runden": [
+      "heim",
+      "gast",
+      "gast"
+     ],
+     "quelle": "GeoSphere Austria, Salzburg Flughafen · DWD, Köln/Bonn · Jahr 2025",
+     "hinweis": "Tage mit mindestens 1 mm Niederschlag"
+    }
+   },
+   {
+    "dauer": 2.6,
+    "folie": {
+     "layout": "endstand",
+     "label": "Endstand",
+     "symbol": "pokal",
+     "heim": {
+      "name": "Salzburg",
+      "punkte": 1
+     },
+     "gast": {
+      "name": "Köln",
+      "punkte": 2
+     },
+     "headline": "Köln hatte das freundlichere Wetter",
+     "unter": "In Salzburg schien die Sonne länger – doch 2 von 3 Runden und 3 Punkte gehen an Köln."
+    }
+   },
+   {
+    "dauer": 5.5,
+    "folie": {
+     "layout": "tipp",
+     "label": "Morgen · Spiel 3",
+     "frage": "Wer gewinnt?",
+     "heim": {
+      "name": "Luzern"
+     },
+     "gast": {
+      "name": "Leipzig"
+     },
+     "aufruf": "Schreib einfach den Namen der Stadt in die Kommentare.",
+     "teilen": "Schick das jemandem aus Salzburg oder Köln."
+    }
+   }
+  ]
+ },
+ "karussell": {
+  "format": "karte",
+  "datei": "karussell_{n}.png",
+  "folien": [
+   {
+    "layout": "duell",
+    "label": "Spieltag 2 · Spiel 2",
+    "thema_label": "Wo war das Wetter freundlicher?",
+    "thema_hervor": "freundlicher",
+    "heim": {
+     "name": "Salzburg",
+     "land": "AT",
+     "bild": "../../img/salzburg.jpg",
+     "bild_pos": "50% 40%"
+    },
+    "gast": {
+     "name": "Köln",
+     "land": "DE",
+     "bild": "../../img/koeln.jpg",
+     "bild_pos": "50% 30%"
+    },
+    "mitte": "gegen"
+   },
+   {
+    "layout": "fragen",
+    "label": "Spieltag 2 · Spiel 2 · 3 Runden",
+    "symbol": "pokal",
+    "headline": "Wo war das Wetter freundlicher?",
+    "fragen": [
+     {
+      "symbol": "sonne",
+      "frage": "Wo schien die Sonne länger?"
+     },
+     {
+      "symbol": "regen",
+      "frage": "Wo fiel weniger Niederschlag?"
+     },
+     {
+      "symbol": "regen",
+      "frage": "Wo gab es weniger nasse Tage?"
+     }
+    ],
+    "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 1 von 3",
+    "symbol": "sonne",
+    "nr": 1,
+    "headline": "Wo schien die Sonne länger?",
+    "einheit": "Std.",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Salzburg",
+     "wert": 1994.0
+    },
+    "gast": {
+     "name": "Köln",
+     "wert": 1863.0
+    },
+    "sieger": "heim",
+    "stand_vorher": {
+     "heim": 0,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "runden": [
+     "heim",
+     null,
+     null
+    ],
+    "quelle": "GeoSphere Austria, Salzburg Flughafen · DWD, Köln/Bonn · Jahr 2025",
+    "hinweis": "Sonnenscheindauer, Summe 2025"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 2 von 3",
+    "symbol": "regen",
+    "nr": 2,
+    "headline": "Wo fiel weniger Niederschlag?",
+    "einheit": "mm",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Salzburg",
+     "wert": 930
+    },
+    "gast": {
+     "name": "Köln",
+     "wert": 649.2
+    },
+    "sieger": "gast",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "runden": [
+     "heim",
+     "gast",
+     null
+    ],
+    "quelle": "GeoSphere Austria, Salzburg Flughafen · DWD, Köln/Bonn · Jahr 2025",
+    "hinweis": "Regen und Schnee, Jahressumme"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 3 von 3",
+    "symbol": "regen",
+    "nr": 3,
+    "headline": "Wo gab es weniger nasse Tage?",
+    "einheit": "Tage",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Salzburg",
+     "wert": 107
+    },
+    "gast": {
+     "name": "Köln",
+     "wert": 101
+    },
+    "sieger": "gast",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 2
+    },
+    "runden": [
+     "heim",
+     "gast",
+     "gast"
+    ],
+    "quelle": "GeoSphere Austria, Salzburg Flughafen · DWD, Köln/Bonn · Jahr 2025",
+    "hinweis": "Tage mit mindestens 1 mm Niederschlag"
+   },
+   {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Salzburg",
+     "punkte": 1
+    },
+    "gast": {
+     "name": "Köln",
+     "punkte": 2
+    },
+    "headline": "Köln hatte das freundlichere Wetter",
+    "unter": "In Salzburg schien die Sonne länger – doch 2 von 3 Runden und 3 Punkte gehen an Köln."
+   }
+  ]
+ },
+ "bilder": [
+  {
+   "datei": "story.png",
+   "format": "story",
+   "folie": {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Salzburg",
+     "punkte": 1
+    },
+    "gast": {
+     "name": "Köln",
+     "punkte": 2
+    },
+    "headline": "Köln hatte das freundlichere Wetter",
+    "unter": "Morgen: Luzern gegen Leipzig – wer gewinnt?"
+   }
+  }
+ ],
+ "bildunterschrift": "Salzburg oder Köln: Wo war das Wetter freundlicher?\nSpieltag 2 · Spiel 2 der Städteliga: 3 Runden, 3 Punkte – wer holt sie? Die Auflösung kommt im Reel.\nMorgen: Luzern gegen Leipzig. Wer gewinnt? Schreib einfach den Namen der Stadt in die Kommentare.\nSchick das jemandem aus Salzburg oder Köln.\n\nQuellen: GeoSphere Austria, Salzburg Flughafen; DWD, Köln/Bonn; Jahr 2025.\nMit KI erstellt.\n#salzburg #koeln #wetter #städteliga",
+ "spiel": {
+  "heim": "Salzburg",
+  "gast": "Köln",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "Köln",
+  "kennzahlen": [
+   "sonnenstunden",
+   "niederschlag",
+   "regentage"
+  ]
+ }
+}

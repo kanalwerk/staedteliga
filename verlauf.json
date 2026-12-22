@@ -1,93 +1,106 @@
 [
-  {
-    "datum": "2026-12-14",
-    "spieltag": 1,
-    "spiel": 1,
-    "heim": "Leipzig",
-    "gast": "Salzburg",
-    "stand": [
-      2,
-      1
-    ],
-    "sieger": "Leipzig",
-    "musik": "Travel Motivation"
-  },
-  {
-    "datum": "2026-12-15",
-    "spieltag": 1,
-    "spiel": 2,
-    "heim": "Basel",
-    "gast": "Freiburg",
-    "stand": [
-      0,
-      3
-    ],
-    "sieger": "Freiburg",
-    "musik": "Wildflower (Instrumental)"
-  },
-  {
-    "datum": "2026-12-16",
-    "spieltag": 1,
-    "spiel": 3,
-    "heim": "Köln",
-    "gast": "Zürich",
-    "stand": [
-      1,
-      2
-    ],
-    "sieger": "Zürich",
-    "musik": "Europa"
-  },
-  {
-    "datum": "2026-12-17",
-    "spieltag": 1,
-    "spiel": 4,
-    "heim": "München",
-    "gast": "Luzern",
-    "stand": [
-      3,
-      0
-    ],
-    "sieger": "München",
-    "musik": "Clear Signal"
-  },
-  {
-    "datum": "2026-12-18",
-    "spieltag": 1,
-    "spiel": 5,
-    "heim": "Innsbruck",
-    "gast": "Bern",
-    "stand": [
-      1,
-      2
-    ],
-    "sieger": "Bern",
-    "musik": "At World's End"
-  },
-  {
-    "datum": "2026-12-19",
-    "spieltag": 1,
-    "spiel": 6,
-    "heim": "Graz",
-    "gast": "St. Gallen",
-    "stand": [
-      1,
-      2
-    ],
-    "sieger": "St. Gallen",
-    "musik": "Smile (Instrumental)"
-  },
-  {
-    "datum": "2026-12-20",
-    "spieltag": 1,
-    "spiel": 7,
-    "heim": "Wien",
-    "gast": "Hamburg",
-    "stand": [
-      2,
-      1
-    ],
-    "sieger": "Wien",
-    "musik": "Mech Aria"
-  }
+ {
+  "datum": "2026-12-14",
+  "spieltag": 1,
+  "spiel": 1,
+  "heim": "Leipzig",
+  "gast": "Salzburg",
+  "stand": [
+   2,
+   1
+  ],
+  "sieger": "Leipzig",
+  "musik": "Travel Motivation"
+ },
+ {
+  "datum": "2026-12-15",
+  "spieltag": 1,
+  "spiel": 2,
+  "heim": "Basel",
+  "gast": "Freiburg",
+  "stand": [
+   0,
+   3
+  ],
+  "sieger": "Freiburg",
+  "musik": "Wildflower (Instrumental)"
+ },
+ {
+  "datum": "2026-12-16",
+  "spieltag": 1,
+  "spiel": 3,
+  "heim": "Köln",
+  "gast": "Zürich",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "Zürich",
+  "musik": "Europa"
+ },
+ {
+  "datum": "2026-12-17",
+  "spieltag": 1,
+  "spiel": 4,
+  "heim": "München",
+  "gast": "Luzern",
+  "stand": [
+   3,
+   0
+  ],
+  "sieger": "München",
+  "musik": "Clear Signal"
+ },
+ {
+  "datum": "2026-12-18",
+  "spieltag": 1,
+  "spiel": 5,
+  "heim": "Innsbruck",
+  "gast": "Bern",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "Bern",
+  "musik": "At World's End"
+ },
+ {
+  "datum": "2026-12-19",
+  "spieltag": 1,
+  "spiel": 6,
+  "heim": "Graz",
+  "gast": "St. Gallen",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "St. Gallen",
+  "musik": "Smile (Instrumental)"
+ },
+ {
+  "datum": "2026-12-20",
+  "spieltag": 1,
+  "spiel": 7,
+  "heim": "Wien",
+  "gast": "Hamburg",
+  "stand": [
+   2,
+   1
+  ],
+  "sieger": "Wien",
+  "musik": "Mech Aria"
+ },
+ {
+  "datum": "2026-12-22",
+  "spieltag": 2,
+  "spiel": 2,
+  "heim": "Salzburg",
+  "gast": "Köln",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "Köln",
+  "musik": "Travel Motivation"
+ }
 ]

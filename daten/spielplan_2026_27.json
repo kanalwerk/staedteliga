@@ -55,6 +55,8 @@
   {
    "spieltag": 2,
    "spielfrei": "Bern",
+   "thema": "Wetter",
+   "matrix": "daten/matrix_wetterjahr_2025.json",
    "spiele": [
     {
      "spiel": 1,

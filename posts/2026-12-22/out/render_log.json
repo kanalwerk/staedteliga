@@ -1,0 +1,187 @@
+{
+ "bilder": [
+  {
+   "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/story.png",
+   "einpassen": [
+    {
+     "box": "endstand",
+     "faktor": 1,
+     "ueberlauf": false
+    }
+   ]
+  },
+  {
+   "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/karussell_1.png",
+   "einpassen": [
+    {
+     "box": "stadt-heim",
+     "faktor": 1,
+     "ueberlauf": false
+    },
+    {
+     "box": "stadt-gast",
+     "faktor": 1,
+     "ueberlauf": false
+    }
+   ]
+  },
+  {
+   "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/karussell_2.png",
+   "einpassen": [
+    {
+     "box": "fragen",
+     "faktor": 1,
+     "ueberlauf": false
+    }
+   ]
+  },
+  {
+   "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/karussell_3.png",
+   "einpassen": [
+    {
+     "box": "runde",
+     "faktor": 1,
+     "ueberlauf": false
+    }
+   ]
+  },
+  {
+   "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/karussell_4.png",
+   "einpassen": [
+    {
+     "box": "runde",
+     "faktor": 1,
+     "ueberlauf": false
+    }
+   ]
+  },
+  {
+   "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/karussell_5.png",
+   "einpassen": [
+    {
+     "box": "runde",
+     "faktor": 1,
+     "ueberlauf": false
+    }
+   ]
+  },
+  {
+   "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/karussell_6.png",
+   "einpassen": [
+    {
+     "box": "endstand",
+     "faktor": 1,
+     "ueberlauf": false
+    }
+   ]
+  }
+ ],
+ "reel": {
+  "datei": "/home/claude/basis/kanal/posts/2026-12-22/out/reel.mp4",
+  "dauer": 32.3,
+  "bilder": 969,
+  "einpassen": [
+   {
+    "box": "stadt-heim",
+    "faktor": 0.8,
+    "ueberlauf": false
+   },
+   {
+    "box": "stadt-gast",
+    "faktor": 1,
+    "ueberlauf": false
+   },
+   {
+    "box": "fragen",
+    "faktor": 0.56,
+    "ueberlauf": false
+   },
+   {
+    "box": "runde",
+    "faktor": 0.64,
+    "ueberlauf": false
+   },
+   {
+    "box": "runde",
+    "faktor": 0.6,
+    "ueberlauf": false
+   },
+   {
+    "box": "runde",
+    "faktor": 0.6,
+    "ueberlauf": false
+   },
+   {
+    "box": "endstand",
+    "faktor": 1,
+    "ueberlauf": false
+   },
+   {
+    "box": "tipp",
+    "faktor": 1,
+    "ueberlauf": false
+   },
+   {
+    "box": "stadt-heim",
+    "faktor": 0.8,
+    "ueberlauf": false
+   },
+   {
+    "box": "stadt-gast",
+    "faktor": 1,
+    "ueberlauf": false
+   }
+  ],
+  "szenen": [
+   {
+    "t0": 0.0,
+    "dauer": 2.4,
+    "fest": true
+   },
+   {
+    "t0": 2.4,
+    "dauer": 6.2,
+    "fest": false
+   },
+   {
+    "t0": 8.6,
+    "dauer": 5.2,
+    "fest": false
+   },
+   {
+    "t0": 13.8,
+    "dauer": 5.2,
+    "fest": false
+   },
+   {
+    "t0": 19.0,
+    "dauer": 5.2,
+    "fest": false
+   },
+   {
+    "t0": 24.2,
+    "dauer": 2.6,
+    "fest": false
+   },
+   {
+    "t0": 26.8,
+    "dauer": 5.5,
+    "fest": false
+   },
+   {
+    "t0": 31.8,
+    "dauer": 0.5,
+    "fest": true,
+    "schleife": true
+   }
+  ]
+ },
+ "texthinweise": [
+  "bildunterschrift: Stichwort «TIPP» fehlt ganz – im Feed sichtbar sind nur die ersten ca. 125 Zeichen (höchstens zwei Zeilen), Aufruf nach vorne nehmen"
+ ],
+ "caption_vorschau": {
+  "reels_tab": "Salzburg oder Köln: Wo war das Wetter freundlicher? … mehr",
+  "feed": "Salzburg oder Köln: Wo war das Wetter freundlicher?\nSpieltag 2 · Spiel 2 der Städteliga: 3 Runden, 3 Punkte – wer holt sie? D … mehr"
+ },
+ "fehlende_bilder": []
+}
