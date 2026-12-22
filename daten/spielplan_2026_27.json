@@ -105,6 +105,8 @@
   {
    "spieltag": 3,
    "spielfrei": "Wien",
+   "thema": "Sommer",
+   "matrix": "daten/matrix_sommer_2025.json",
    "spiele": [
     {
      "spiel": 1,

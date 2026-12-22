@@ -46,6 +46,56 @@
   }
  },
  "staedte": {
+  "Zürich": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Zürich/Fluntern",
+   "werte": {
+    "niederschlag": 1099.3,
+    "regentage": 119,
+    "frosttage": 58,
+    "sonnenstunden": 1832.3
+   }
+  },
+  "Basel": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Basel/Binningen",
+   "werte": {
+    "niederschlag": 929.7,
+    "regentage": 112,
+    "frosttage": 44,
+    "sonnenstunden": 1885.9
+   }
+  },
+  "Bern": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Bern/Zollikofen",
+   "werte": {
+    "niederschlag": 1060.9,
+    "regentage": 111,
+    "frosttage": 83,
+    "sonnenstunden": 1923.8
+   }
+  },
+  "Luzern": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Luzern",
+   "werte": {
+    "niederschlag": 1222,
+    "regentage": 120,
+    "frosttage": 50,
+    "sonnenstunden": 1669.5
+   }
+  },
+  "St. Gallen": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, St. Gallen",
+   "werte": {
+    "niederschlag": 1165,
+    "regentage": 119,
+    "frosttage": 72,
+    "sonnenstunden": 1718.9
+   }
+  },
   "Wien": {
    "land": "AT",
    "quelle": "GeoSphere Austria, Wien Hohe Warte",
@@ -146,9 +196,10 @@
  },
  "quellen_url": {
   "AT": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (so_h, rr, tage_rr_1, tage_frost)",
-  "DE": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (SDK, RSK, TNK aus Tageswerten)"
+  "DE": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (SDK, RSK, TNK aus Tageswerten)",
+  "CH": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Tageswerte sre000d0, rre150d0, tre200dn)"
  },
  "sieger_titel": "{s} hatte das freundlichere Wetter",
  "motto_hervor": "freundlicher",
- "offen": "Schweizer Städte (MeteoSchweiz) noch nicht geladen; Graz und Leipzig ohne Sonnenstunden an der Station; Hamburg Sonnenstunden ausgelassen (10 Tage fehlen)."
+ "offen": "Graz und Leipzig ohne Sonnenstunden an der Station; Hamburg Sonnenstunden ausgelassen (10 Tage fehlen); Köln Niederschlag mit 1 fehlenden Tag."
 }

@@ -1,0 +1,207 @@
+{
+ "thema": "Sommer",
+ "zeitraum": "Jahr 2025",
+ "motto": "Wo war es heisser?",
+ "abruf": "2026-12-22",
+ "kennzahlen": {
+  "hitzetage": {
+   "frage": "Wo gab es mehr Hitzetage?",
+   "kurz": "Hitzetage",
+   "einheit": "Tage",
+   "sieg": "mehr",
+   "dezimalen": 0,
+   "symbol": "sonne",
+   "hinweis": "Tage mit mindestens 30 °C",
+   "satz": "{s} hatte mehr Hitzetage"
+  },
+  "sommertage": {
+   "frage": "Wo gab es mehr Sommertage?",
+   "kurz": "Sommertage",
+   "einheit": "Tage",
+   "sieg": "mehr",
+   "dezimalen": 0,
+   "symbol": "sonne",
+   "hinweis": "Tage mit mindestens 25 °C",
+   "satz": "{s} hatte mehr Sommertage"
+  },
+  "hoechstwert": {
+   "frage": "Wo wurde es am heissesten?",
+   "kurz": "Höchstwert",
+   "einheit": "°C",
+   "sieg": "mehr",
+   "dezimalen": 1,
+   "symbol": "thermometer",
+   "hinweis": "höchster gemessener Wert 2025",
+   "satz": "In {s} wurde es heisser"
+  },
+  "tropennaechte": {
+   "frage": "Wo gab es mehr Tropennächte?",
+   "kurz": "Tropennächte",
+   "einheit": "Nächte",
+   "sieg": "mehr",
+   "dezimalen": 0,
+   "symbol": "thermometer",
+   "hinweis": "Nächte, in denen es nicht unter 20 °C fiel",
+   "satz": "{s} hatte mehr Tropennächte"
+  }
+ },
+ "staedte": {
+  "Zürich": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Zürich/Fluntern",
+   "werte": {
+    "sommertage": 54,
+    "hitzetage": 14,
+    "tropennaechte": 4,
+    "hoechstwert": 33.4
+   }
+  },
+  "Basel": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Basel/Binningen",
+   "werte": {
+    "sommertage": 70,
+    "hitzetage": 23,
+    "tropennaechte": 5,
+    "hoechstwert": 36
+   }
+  },
+  "Bern": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Bern/Zollikofen",
+   "werte": {
+    "sommertage": 59,
+    "hitzetage": 18,
+    "tropennaechte": 0,
+    "hoechstwert": 34.3
+   }
+  },
+  "Luzern": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, Luzern",
+   "werte": {
+    "sommertage": 60,
+    "hitzetage": 17,
+    "tropennaechte": 0,
+    "hoechstwert": 33.5
+   }
+  },
+  "St. Gallen": {
+   "land": "CH",
+   "quelle": "MeteoSchweiz, St. Gallen",
+   "werte": {
+    "sommertage": 34,
+    "hitzetage": 1,
+    "tropennaechte": 3,
+    "hoechstwert": 31
+   }
+  },
+  "Wien": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Wien Hohe Warte",
+   "werte": {
+    "sommertage": 84,
+    "hitzetage": 27,
+    "tropennaechte": 7,
+    "hoechstwert": 36.8
+   }
+  },
+  "Graz": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Graz Universität",
+   "werte": {
+    "sommertage": 85,
+    "hitzetage": 32,
+    "tropennaechte": 1,
+    "hoechstwert": 35.0
+   }
+  },
+  "Linz": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Linz Stadt",
+   "werte": {
+    "sommertage": 70,
+    "hitzetage": 19,
+    "tropennaechte": 0,
+    "hoechstwert": 34.3
+   }
+  },
+  "Salzburg": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Salzburg Flughafen",
+   "werte": {
+    "sommertage": 63,
+    "hitzetage": 21,
+    "tropennaechte": 0,
+    "hoechstwert": 33.6
+   }
+  },
+  "Innsbruck": {
+   "land": "AT",
+   "quelle": "GeoSphere Austria, Innsbruck Universität",
+   "werte": {
+    "sommertage": 75,
+    "hitzetage": 33,
+    "tropennaechte": 1,
+    "hoechstwert": 35.6
+   }
+  },
+  "München": {
+   "land": "DE",
+   "quelle": "DWD, München-Stadt",
+   "werte": {
+    "sommertage": 60,
+    "hitzetage": 19,
+    "tropennaechte": 0,
+    "hoechstwert": 34.3
+   }
+  },
+  "Hamburg": {
+   "land": "DE",
+   "quelle": "DWD, Hamburg-Fuhlsbüttel",
+   "werte": {
+    "sommertage": 20,
+    "hitzetage": 6,
+    "tropennaechte": 0,
+    "hoechstwert": 35.3
+   }
+  },
+  "Köln": {
+   "land": "DE",
+   "quelle": "DWD, Köln/Bonn",
+   "werte": {
+    "sommertage": 50,
+    "hitzetage": 12,
+    "tropennaechte": 0,
+    "hoechstwert": 37.8
+   }
+  },
+  "Leipzig": {
+   "land": "DE",
+   "quelle": "DWD, Leipzig-Holzhausen",
+   "werte": {
+    "sommertage": 58,
+    "hitzetage": 15,
+    "tropennaechte": 0,
+    "hoechstwert": 37.3
+   }
+  },
+  "Freiburg": {
+   "land": "DE",
+   "quelle": "DWD, Freiburg",
+   "werte": {
+    "sommertage": 64,
+    "hitzetage": 18,
+    "tropennaechte": 1,
+    "hoechstwert": 35.0
+   }
+  }
+ },
+ "quellen_url": {
+  "CH": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Tageswerte tre200dx, tre200dn)",
+  "AT": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1d (tlmax, tlmin)",
+  "DE": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (TXK, TNK)"
+ },
+ "sieger_titel": "{s} hatte den heisseren Sommer",
+ "motto_hervor": "heisser"
+}
