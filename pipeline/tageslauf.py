@@ -3,7 +3,8 @@
     python3 pipeline/tageslauf.py <D> [--repo .] [--musik ../musik] [--ohne-musik]
 
 Gibt am Ende eine JSON-Zeile aus (Spiel, Stand, Sieger, Morgen, Musik, Ausgabeordner, Bildunterschrift).
-Exit 4 = kein Spiel oder keine Matrix für D (nichts veröffentlichen, im Bericht melden).
+Exit 4 = kein Spiel an D, oder gar keine Matrix passt zur Paarung (nichts veröffentlichen, im Bericht melden).
+Fehlt die Matrix des Spieltags, wird die neueste passende Matrix verwendet ("matrix_ersatz" in der JSON-Zeile).
 """
 import argparse, datetime as dt, json, os, pathlib, subprocess, sys
 
@@ -27,9 +28,27 @@ def finde(tag):
 st, sp = finde(D)
 if not sp:
     print(json.dumps({"fehler": f"kein Spiel am {D}"}, ensure_ascii=False)); sys.exit(4)
-matrix = st.get("matrix")
-if not matrix or not (R / matrix).exists():
-    print(json.dumps({"fehler": f"Spieltag {st['spieltag']}: keine Matrix (Thema fehlt)"}, ensure_ascii=False)); sys.exit(4)
+def _passt(mpfad, heim, gast):  # Matrix liefert für die Paarung mind. 3 Kennzahlen ohne Gleichstand
+    try:
+        M = json.loads((R / mpfad).read_text()); S, K = M["staedte"], M["kennzahlen"]
+        h, g = S[heim]["werte"], S[gast]["werte"]
+    except Exception:
+        return False
+    return sum(1 for k, v in K.items() if k in h and k in g
+               and round(h[k], v["dezimalen"]) != round(g[k], v["dezimalen"])) >= 3
+
+
+# Vorrang hat das tägliche Veröffentlichen (Entscheid Timo 22.12.2026): fehlt die Matrix des Spieltags oder passt sie
+# nicht zur Paarung, nimm die neueste vorhandene Matrix eines früheren (sonst späteren) Spieltags, die passt.
+matrix = st.get("matrix"); ersatz = None
+if not (matrix and (R / matrix).exists() and _passt(matrix, sp["heim"], sp["gast"])):
+    nr = st["spieltag"]
+    kandidaten = [s.get("matrix") for s in sorted(plan["spieltage"], key=lambda s: (s["spieltag"] > nr, -s["spieltag"] if s["spieltag"] < nr else s["spieltag"]))]
+    for k in dict.fromkeys(m for m in kandidaten if m):
+        if (R / k).exists() and _passt(k, sp["heim"], sp["gast"]):
+            ersatz = {"geplant": matrix, "verwendet": k}; matrix = k; break
+    else:
+        print(json.dumps({"fehler": f"Spieltag {st['spieltag']}: keine passende Matrix (Thema fehlt)"}, ensure_ascii=False)); sys.exit(4)
 
 st2, sp2 = finde(D + dt.timedelta(days=1))
 if sp2:
@@ -84,7 +103,7 @@ rc = [sys.executable, str(P / "rendern.py"), str(out / "post.json"), str(out / "
 if musik:
     rc += ["--audio", str(wav)]
 r = subprocess.run(rc, capture_output=True, text=True)
-print(json.dumps({"datum": str(D), "spieltag": st["spieltag"], "spiel": sp["spiel"], "thema": st.get("thema"),
+print(json.dumps({"datum": str(D), "spieltag": st["spieltag"], "spiel": sp["spiel"], "thema": st.get("thema"), "matrix": matrix, "matrix_ersatz": ersatz,
                   "heim": sp["heim"], "gast": sp["gast"], "stand": spiel["stand"], "sieger": spiel["sieger"],
                   "morgen": naechstes, "reel_dauer": dauer, "musik": musik, "render_exit": r.returncode,
                   "render_log": r.stdout[-600:] + r.stderr[-600:], "ausgabe": str(out / "out"),
