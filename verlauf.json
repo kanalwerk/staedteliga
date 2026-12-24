@@ -102,5 +102,18 @@
   ],
   "sieger": "Köln",
   "musik": "Travel Motivation"
+ },
+ {
+  "datum": "2026-12-24",
+  "spieltag": 2,
+  "spiel": 4,
+  "heim": "Zürich",
+  "gast": "Basel",
+  "stand": [
+   0,
+   3
+  ],
+  "sieger": "Basel",
+  "musik": "Europa"
  }
 ]
