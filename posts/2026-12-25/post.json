@@ -1,0 +1,409 @@
+{
+ "datum": "2026-12-25",
+ "thema": "Linz gegen Graz (Wetter)",
+ "quellen": [
+  {
+   "titel": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (so_h, rr, tage_rr_1, tage_frost)",
+   "url": "https://dataset.api.hub.geosphere.at/v1/station/historical/klima-v2-1m (so_h, rr, tage_rr_1, tage_frost)"
+  },
+  {
+   "titel": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (SDK, RSK, TNK aus Tageswerten)",
+   "url": "https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/ (SDK, RSK, TNK aus Tageswerten)"
+  },
+  {
+   "titel": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Tageswerte sre000d0, rre150d0, tre200dn)",
+   "url": "https://data.geo.admin.ch/ch.meteoschweiz.ogd-smn/ (Tageswerte sre000d0, rre150d0, tre200dn)"
+  }
+ ],
+ "reel": {
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "schleife": true,
+  "szenen": [
+   {
+    "dauer": 2.4,
+    "folie": {
+     "layout": "duell",
+     "label": "Spieltag 2 · Spiel 5",
+     "thema_label": "Wo war das Wetter freundlicher?",
+     "thema_hervor": "freundlicher",
+     "heim": {
+      "name": "Linz",
+      "land": "AT",
+      "bild": "../../img/linz.jpg",
+      "bild_pos": "50% 50%"
+     },
+     "gast": {
+      "name": "Graz",
+      "land": "AT",
+      "bild": "../../img/graz.jpg",
+      "bild_pos": "50% 45%"
+     },
+     "mitte": "gegen"
+    }
+   },
+   {
+    "dauer": 6.2,
+    "folie": {
+     "layout": "fragen",
+     "label": "Spieltag 2 · Spiel 5 · 3 Runden",
+     "symbol": "pokal",
+     "headline": "Wo war das Wetter freundlicher?",
+     "fragen": [
+      {
+       "symbol": "regen",
+       "frage": "Wo fiel weniger Niederschlag?"
+      },
+      {
+       "symbol": "regen",
+       "frage": "Wo gab es weniger nasse Tage?"
+      },
+      {
+       "symbol": "frost",
+       "frage": "Wo gab es seltener Minusgrade?"
+      }
+     ],
+     "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 1 von 3",
+     "symbol": "regen",
+     "nr": 1,
+     "headline": "Wo fiel weniger Niederschlag?",
+     "einheit": "mm",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Linz",
+      "wert": 757
+     },
+     "gast": {
+      "name": "Graz",
+      "wert": 771
+     },
+     "sieger": "heim",
+     "stand_vorher": {
+      "heim": 0,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "runden": [
+      "heim",
+      null,
+      null
+     ],
+     "quelle": "GeoSphere Austria (Linz Stadt, Graz Universität) · Jahr 2025",
+     "hinweis": "Regen und Schnee, Jahressumme"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 2 von 3",
+     "symbol": "regen",
+     "nr": 2,
+     "headline": "Wo gab es weniger nasse Tage?",
+     "einheit": "Tage",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Linz",
+      "wert": 94
+     },
+     "gast": {
+      "name": "Graz",
+      "wert": 74
+     },
+     "sieger": "gast",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 0
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "runden": [
+      "heim",
+      "gast",
+      null
+     ],
+     "quelle": "GeoSphere Austria (Linz Stadt, Graz Universität) · Jahr 2025",
+     "hinweis": "Tage mit mindestens 1 mm Niederschlag"
+    }
+   },
+   {
+    "dauer": 5.2,
+    "folie": {
+     "layout": "runde",
+     "label": "Runde 3 von 3",
+     "symbol": "frost",
+     "nr": 3,
+     "headline": "Wo gab es seltener Minusgrade?",
+     "einheit": "Tage",
+     "dezimalen": 0,
+     "heim": {
+      "name": "Linz",
+      "wert": 71
+     },
+     "gast": {
+      "name": "Graz",
+      "wert": 70
+     },
+     "sieger": "gast",
+     "stand_vorher": {
+      "heim": 1,
+      "gast": 1
+     },
+     "stand_nachher": {
+      "heim": 1,
+      "gast": 2
+     },
+     "runden": [
+      "heim",
+      "gast",
+      "gast"
+     ],
+     "quelle": "GeoSphere Austria (Linz Stadt, Graz Universität) · Jahr 2025",
+     "hinweis": "Tage, an denen es unter 0 °C fiel"
+    }
+   },
+   {
+    "dauer": 2.6,
+    "folie": {
+     "layout": "endstand",
+     "label": "Endstand",
+     "symbol": "pokal",
+     "heim": {
+      "name": "Linz",
+      "punkte": 1
+     },
+     "gast": {
+      "name": "Graz",
+      "punkte": 2
+     },
+     "headline": "Graz hatte das freundlichere Wetter",
+     "unter": "In Linz fiel weniger Niederschlag – doch 2 von 3 Runden und 3 Punkte gehen an Graz."
+    }
+   },
+   {
+    "dauer": 5.5,
+    "folie": {
+     "layout": "tipp",
+     "label": "Morgen · Spiel 6",
+     "frage": "Wer gewinnt?",
+     "heim": {
+      "name": "Hamburg"
+     },
+     "gast": {
+      "name": "München"
+     },
+     "aufruf": "Schreib einfach den Namen der Stadt in die Kommentare.",
+     "teilen": "Schick das jemandem aus Linz oder Graz."
+    }
+   }
+  ]
+ },
+ "karussell": {
+  "format": "karte",
+  "datei": "karussell_{n}.png",
+  "folien": [
+   {
+    "layout": "duell",
+    "label": "Spieltag 2 · Spiel 5",
+    "thema_label": "Wo war das Wetter freundlicher?",
+    "thema_hervor": "freundlicher",
+    "heim": {
+     "name": "Linz",
+     "land": "AT",
+     "bild": "../../img/linz.jpg",
+     "bild_pos": "50% 50%"
+    },
+    "gast": {
+     "name": "Graz",
+     "land": "AT",
+     "bild": "../../img/graz.jpg",
+     "bild_pos": "50% 45%"
+    },
+    "mitte": "gegen"
+   },
+   {
+    "layout": "fragen",
+    "label": "Spieltag 2 · Spiel 5 · 3 Runden",
+    "symbol": "pokal",
+    "headline": "Wo war das Wetter freundlicher?",
+    "fragen": [
+     {
+      "symbol": "regen",
+      "frage": "Wo fiel weniger Niederschlag?"
+     },
+     {
+      "symbol": "regen",
+      "frage": "Wo gab es weniger nasse Tage?"
+     },
+     {
+      "symbol": "frost",
+      "frage": "Wo gab es seltener Minusgrade?"
+     }
+    ],
+    "unter": "Wer holt welche Runde? Tipp mit – die Auflösung folgt."
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 1 von 3",
+    "symbol": "regen",
+    "nr": 1,
+    "headline": "Wo fiel weniger Niederschlag?",
+    "einheit": "mm",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Linz",
+     "wert": 757
+    },
+    "gast": {
+     "name": "Graz",
+     "wert": 771
+    },
+    "sieger": "heim",
+    "stand_vorher": {
+     "heim": 0,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "runden": [
+     "heim",
+     null,
+     null
+    ],
+    "quelle": "GeoSphere Austria (Linz Stadt, Graz Universität) · Jahr 2025",
+    "hinweis": "Regen und Schnee, Jahressumme"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 2 von 3",
+    "symbol": "regen",
+    "nr": 2,
+    "headline": "Wo gab es weniger nasse Tage?",
+    "einheit": "Tage",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Linz",
+     "wert": 94
+    },
+    "gast": {
+     "name": "Graz",
+     "wert": 74
+    },
+    "sieger": "gast",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 0
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "runden": [
+     "heim",
+     "gast",
+     null
+    ],
+    "quelle": "GeoSphere Austria (Linz Stadt, Graz Universität) · Jahr 2025",
+    "hinweis": "Tage mit mindestens 1 mm Niederschlag"
+   },
+   {
+    "layout": "runde",
+    "label": "Runde 3 von 3",
+    "symbol": "frost",
+    "nr": 3,
+    "headline": "Wo gab es seltener Minusgrade?",
+    "einheit": "Tage",
+    "dezimalen": 0,
+    "heim": {
+     "name": "Linz",
+     "wert": 71
+    },
+    "gast": {
+     "name": "Graz",
+     "wert": 70
+    },
+    "sieger": "gast",
+    "stand_vorher": {
+     "heim": 1,
+     "gast": 1
+    },
+    "stand_nachher": {
+     "heim": 1,
+     "gast": 2
+    },
+    "runden": [
+     "heim",
+     "gast",
+     "gast"
+    ],
+    "quelle": "GeoSphere Austria (Linz Stadt, Graz Universität) · Jahr 2025",
+    "hinweis": "Tage, an denen es unter 0 °C fiel"
+   },
+   {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Linz",
+     "punkte": 1
+    },
+    "gast": {
+     "name": "Graz",
+     "punkte": 2
+    },
+    "headline": "Graz hatte das freundlichere Wetter",
+    "unter": "In Linz fiel weniger Niederschlag – doch 2 von 3 Runden und 3 Punkte gehen an Graz."
+   }
+  ]
+ },
+ "bilder": [
+  {
+   "datei": "story.png",
+   "format": "story",
+   "folie": {
+    "layout": "endstand",
+    "label": "Endstand",
+    "symbol": "pokal",
+    "heim": {
+     "name": "Linz",
+     "punkte": 1
+    },
+    "gast": {
+     "name": "Graz",
+     "punkte": 2
+    },
+    "headline": "Graz hatte das freundlichere Wetter",
+    "unter": "Morgen: Hamburg gegen München – wer gewinnt?"
+   }
+  }
+ ],
+ "bildunterschrift": "Linz oder Graz: Wo war das Wetter freundlicher?\nSpieltag 2 · Spiel 5 der Städteliga: 3 Runden, 3 Punkte – wer holt sie? Die Auflösung kommt im Reel.\nMorgen: Hamburg gegen München. Wer gewinnt? Schreib einfach den Namen der Stadt in die Kommentare.\nSchick das jemandem aus Linz oder Graz.\n\nQuellen: GeoSphere Austria, Linz Stadt; GeoSphere Austria, Graz Universität; Jahr 2025.\nMit KI erstellt.\n#linz #graz #wetter #städteliga",
+ "spiel": {
+  "heim": "Linz",
+  "gast": "Graz",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "Graz",
+  "kennzahlen": [
+   "niederschlag",
+   "regentage",
+   "frosttage"
+  ]
+ }
+}

@@ -115,5 +115,18 @@
   ],
   "sieger": "Basel",
   "musik": "Europa"
+ },
+ {
+  "datum": "2026-12-25",
+  "spieltag": 2,
+  "spiel": 5,
+  "heim": "Linz",
+  "gast": "Graz",
+  "stand": [
+   1,
+   2
+  ],
+  "sieger": "Graz",
+  "musik": "Clear Signal"
  }
 ]
