@@ -128,5 +128,18 @@
   ],
   "sieger": "Graz",
   "musik": "Clear Signal"
+ },
+ {
+  "datum": "2026-12-26",
+  "spieltag": 2,
+  "spiel": 6,
+  "heim": "Hamburg",
+  "gast": "München",
+  "stand": [
+   3,
+   0
+  ],
+  "sieger": "Hamburg",
+  "musik": "At World's End"
  }
 ]
